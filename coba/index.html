@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Arcade Mini Games Terbaik!</title>
+    <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;700;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="particles"></div>
+    
+    <header>
+        <h1>🎮 Mini Games Kikyy 🎲</h1>
+        <p>Pilih game seru favoritmu dan mainkan sekarang!</p>
+    </header>
+
+    <nav class="game-selector">
+        <button class="nav-btn active" data-target="tictactoe">Tic Tac Toe</button>
+        <button class="nav-btn" data-target="rps">Batu Gunting Kertas</button>
+        <button class="nav-btn" data-target="snake">Snake Game</button>
+    </nav>
+
+    <main class="game-container">
+        <!-- Tic Tac Toe -->
+        <section id="tictactoe" class="game-section active">
+            <h2>Tic Tac Toe</h2>
+            <div class="status" id="ttt-status">Giliran X</div>
+            <div class="ttt-board" id="ttt-board">
+                <div class="ttt-cell" data-index="0"></div>
+                <div class="ttt-cell" data-index="1"></div>
+                <div class="ttt-cell" data-index="2"></div>
+                <div class="ttt-cell" data-index="3"></div>
+                <div class="ttt-cell" data-index="4"></div>
+                <div class="ttt-cell" data-index="5"></div>
+                <div class="ttt-cell" data-index="6"></div>
+                <div class="ttt-cell" data-index="7"></div>
+                <div class="ttt-cell" data-index="8"></div>
+            </div>
+            <button class="reset-btn" id="ttt-reset">Restart Game</button>
+        </section>
+
+        <!-- Rock Paper Scissors -->
+        <section id="rps" class="game-section">
+            <h2>Batu Gunting Kertas</h2>
+            <div class="status" id="rps-status">Pilih Senjatamu!</div>
+            <div class="rps-choices">
+                <button class="rps-btn" data-choice="batu">🪨<br>Batu</button>
+                <button class="rps-btn" data-choice="kertas">📄<br>Kertas</button>
+                <button class="rps-btn" data-choice="gunting">✂️<br>Gunting</button>
+            </div>
+            <div class="rps-result" id="rps-result">
+                <div class="player">Kamu: <span>❔</span></div>
+                <div class="vs">VS</div>
+                <div class="bot">Bot: <span>❔</span></div>
+            </div>
+            <div class="rps-score">Score: <span id="rps-score-val">0</span></div>
+            <button class="reset-btn" id="rps-reset">Reset Score</button>
+        </section>
+
+        <!-- Snake Game -->
+        <section id="snake" class="game-section">
+            <h2>Snake Game</h2>
+            <div class="status" id="snake-status">Gunakan panah arah untuk main!</div>
+            <div class="snake-score">Score: <span id="snake-score-val">0</span> | High Score: <span id="snake-hscore-val">0</span></div>
+            <canvas id="snake-canvas" width="400" height="400"></canvas>
+            <div class="snake-controls">
+                <button class="arrow-btn" id="up">⬆️</button>
+                <div class="snake-horizontal">
+                    <button class="arrow-btn" id="left">⬅️</button>
+                    <button class="arrow-btn" id="down">⬇️</button>
+                    <button class="arrow-btn" id="right">➡️</button>
+                </div>
+            </div>
+            <button class="reset-btn" id="snake-start">Start Game</button>
+        </section>
+    </main>
+
+    <footer>
+        <p>Dibuat dengan ide iseng dari seorang Kikyy</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
